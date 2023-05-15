@@ -1,1 +1,29 @@
 Welcome to the buddy-wisdom wiki!
+
+<br>
+
+## ⚒ 기술 스택
+<img width="720" alt="스크린샷 2023-05-15 오후 7 15 02" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/c77facc6-f69c-4200-9ed9-6d5b9b8fe572">
+
+
+<br><br>
+
+## 🏛 인프라 아키텍처
+
+<br><br>
+
+
+## 🎨 Mockup UI
+
+|                         일정 조회                         |                  일정 상세 조회 1                  |                         일정 상세 조회 2                         |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| <img alt="일정조회" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/a6c6807f-6128-4b09-9eea-e74421c00922" width=80%> | <img alt="상세조회" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/8c7901e6-0158-4dca-b7d2-d2638f52f90d" width=80%> | <img alt="상세조회2" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/67563cfd-705d-45f3-9e72-02e16b0ef5ef" width=80%> |
+
+
+
+|                         일정 조회                         |                  일정 상세 조회 1                  |                         일정 상세 조회 2                         |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| <img alt="코칭 정보" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/f4da9b09-6144-4d75-97fd-0aa1a79398de" width=80%> | <img alt="일정변경" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/d3003015-66e4-4164-90bd-0baf9a150a87" width=80%> | <img alt="멘티피드" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/59007034-75e9-489a-a1b3-21c686f4a03d" width=80%> |
+
+
+</br>
