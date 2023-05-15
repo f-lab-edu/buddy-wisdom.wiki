@@ -21,7 +21,7 @@ Welcome to the buddy-wisdom wiki!
 
 
 
-|                         일정 조회                         |                  일정 상세 조회 1                  |                         일정 상세 조회 2                         |
+|                         코칭 정보                         |                  일정 변경                  |                         피드 알림                         |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
 | <img alt="코칭 정보" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/f4da9b09-6144-4d75-97fd-0aa1a79398de" width=80%> | <img alt="일정변경" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/d3003015-66e4-4164-90bd-0baf9a150a87" width=80%> | <img alt="멘티피드" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/59007034-75e9-489a-a1b3-21c686f4a03d" width=80%> |
 
