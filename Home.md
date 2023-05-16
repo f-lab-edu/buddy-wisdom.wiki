@@ -21,9 +21,10 @@ Welcome to the buddy-wisdom wiki!
 
 
 
-|                         코칭 정보                         |                  일정 변경                  |                         피드 알림                         |
+|                         코칭 정보                         |                  일정 신청                  |                         피드 알림                         |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img alt="코칭 정보" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/f4da9b09-6144-4d75-97fd-0aa1a79398de" width=80%> | <img alt="일정변경" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/d3003015-66e4-4164-90bd-0baf9a150a87" width=80%> | <img alt="멘티피드" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/59007034-75e9-489a-a1b3-21c686f4a03d" width=80%> |
+| <img alt="코칭 정보" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/f4da9b09-6144-4d75-97fd-0aa1a79398de" width=80%> | <img  alt="스크린샷 2023-05-16 오후 12 36 20" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/ee369d58-3cd8-43a2-8e0d-1f8f8327e738" width=80%> | <img alt="멘티피드" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/59007034-75e9-489a-a1b3-21c686f4a03d" width=80%> |
 
 
 </br>
+
