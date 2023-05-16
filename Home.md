@@ -8,7 +8,7 @@ Welcome to the buddy-wisdom wiki!
 
 <br><br>
 
-## 🏛 인프라 아키텍처
+## 🏛 인프라
 
 <br><br>
 
