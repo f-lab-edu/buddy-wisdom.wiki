@@ -12,6 +12,6 @@
 
 ## ERD
 
-<img width="913" alt="스크린샷 2023-05-29 오전 2 16 06" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/c46d1af7-05c9-4036-a4f1-99543c3abaf6">
+<img width="981" alt="스크린샷 2023-06-16 오전 1 33 24" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/a419a12d-a187-4684-bde3-4316b0191e53">
 
 
