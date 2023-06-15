@@ -3,7 +3,8 @@
 <br>
 
 ## ⚒ 기술 스택
-<img width="720" alt="스크린샷 2023-05-15 오후 7 15 02" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/c77facc6-f69c-4200-9ed9-6d5b9b8fe572">
+<img width="587" alt="스크린샷 2023-06-16 오전 2 36 08" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/de435c30-4f44-46cb-9f8e-ced8bb22bc98">
+
 
 
 <br><br>
