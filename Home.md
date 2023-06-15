@@ -1,4 +1,4 @@
-Welcome to the buddy-wisdom wiki!
+버즈덤 프로젝트 위키 페이지입니다 :)
 
 <br>
 
@@ -8,7 +8,14 @@ Welcome to the buddy-wisdom wiki!
 
 <br><br>
 
-## 🏛 인프라
+## ⚙️ CI/CD
+<img width="706" alt="스크린샷 2023-06-16 오전 2 06 26" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/a0ae2857-98b6-4e12-98e1-387bbe3480d4">
+
+
+<br><br>
+
+## Infrastructure
+<img width="586" alt="스크린샷 2023-06-16 오전 2 33 20" src="https://github.com/f-lab-edu/buddy-wisdom/assets/80027033/238372aa-0460-4f70-aa34-63cc8b864f06">
 
 <br><br>
 
